@@ -4,9 +4,11 @@ import { StyleSheet, Text, View } from 'react-native';
 // ! Básico
 
 export default function Index(){
-	<View style={styles.containerDefault}>
-		<Text>Teste</Text>
-	</View>
+	return(
+		<View style={styles.containerDefault}>
+			<Text>Teste</Text>
+		</View>
+	)
 }
 
 // Para testes
@@ -14,5 +16,7 @@ export default function Index(){
 const styles = StyleSheet.create({
 	containerDefault: {
 		flex: 1,
+		justifyContent: 'center',
+		alignItems: 'center',
 	},
 })
